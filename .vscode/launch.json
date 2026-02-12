@@ -1,0 +1,188 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "LoginPage",
+            "request": "launch",
+            "mainClass": "LoginPage",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "Inside",
+            "request": "launch",
+            "mainClass": "Inside",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "TestMap",
+            "request": "launch",
+            "mainClass": "TestMap",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "Map",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "Settings",
+            "request": "launch",
+            "mainClass": "Settings",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "TitleScreen",
+            "request": "launch",
+            "mainClass": "TitleScreen",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "Settings",
+            "request": "launch",
+            "mainClass": "Settings",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "SignUpPage",
+            "request": "launch",
+            "mainClass": "SignUpPage",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass4",
+            "request": "launch",
+            "mainClass": "KhalidsClass4",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "MainClass",
+            "request": "launch",
+            "mainClass": "MainClass",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_3416b516"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass7",
+            "request": "launch",
+            "mainClass": "KhalidsClass7",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass6",
+            "request": "launch",
+            "mainClass": "KhalidsClass6",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass5",
+            "request": "launch",
+            "mainClass": "KhalidsClass5",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass4",
+            "request": "launch",
+            "mainClass": "KhalidsClass4",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass3",
+            "request": "launch",
+            "mainClass": "KhalidsClass3",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass2",
+            "request": "launch",
+            "mainClass": "KhalidsClass2",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "SignUpPage",
+            "request": "launch",
+            "mainClass": "SignUpPage",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsClass",
+            "request": "launch",
+            "mainClass": "KhalidsClass",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "GridLayoutExample",
+            "request": "launch",
+            "mainClass": "GridLayoutExample",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "FlowLayoutExample",
+            "request": "launch",
+            "mainClass": "FlowLayoutExample",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "KhalidsTestingClass",
+            "request": "launch",
+            "mainClass": "KhalidsTestingClass",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "Map",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "TitleScreen",
+            "request": "launch",
+            "mainClass": "TitleScreen",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "MainClass",
+            "request": "launch",
+            "mainClass": "MainClass",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "java",
+            "name": "MainCode",
+            "request": "launch",
+            "mainClass": "MainCode",
+            "projectName": "Final-Project-Bus-Map-KhalidsPC_a57a6d36"
+        },
+        {
+            "type": "jdk",
+            "request": "launch",
+            "name": "Launch Java App"
+        }
+    ]
+}
